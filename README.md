@@ -1,5 +1,7 @@
 # Taffee capabilities
 
+[![GitHits index status](https://index.githits.dev/badge/repositories/github.com/taffee-ai/taffee-capabilities/index-status.svg)](https://index.githits.dev/repositories/github.com/taffee-ai/taffee-capabilities/)
+
 The capabilities pillar of Taffee answers one question for the rest of the platform: **what can be called, what is it known to do, and on what evidence?**
 
 It publishes a catalog of tools, agents and models. Every entry has a manifest, a label computed from committed evidence, and a way to resolve it to something executable. It does not decide who may use an entry (that is governance), and it does not run agents (that is the orchestrator).
